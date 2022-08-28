@@ -11,7 +11,7 @@
 * Any user can interact with the page however, only logged in users will be able to interact with the properties.
 * View spots
 
-* Logged in users:
+Logged in users:
 
 * Create a spot to host people
 * View spots as well as spots they own
@@ -25,7 +25,7 @@
 * Any user can interact with the page however, only logged in users will be able to interact with the properties.
 * View reviews
 
-*Logged in users:
+Logged in users:
 
 * Can create a review for a spot (only 1 review per user per individual spot. Owners of the spot cannot write a review on their property)
 * View reviews
