@@ -1,6 +1,7 @@
 
 ## User Authentication
 
+* If you click on the FairBnb logo, it will direct you back to the Home Page.
 * Sign Up feature: New Users can create account with a first name, last name, username, email and password. Upon submitting the signup form with invalid data, users will be informed about of invalid inputs. 
 * Login feature: Existing users can log into their accounts to checkout their spots.
 * Demo-User: an already created user so you don't have to sign up and can checkout different functionalities. 
