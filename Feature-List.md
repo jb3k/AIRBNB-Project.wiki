@@ -20,7 +20,7 @@ Logged in users:
 
 
 
-### Reviews:
+## Reviews:
 
 * Any user can interact with the page however, only logged in users will be able to interact with the properties.
 * View reviews
