@@ -1,11 +1,19 @@
 Store = {
-> session:     {
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
-      "username": "JohnSmith",
-      "password": "secret password"
-    }
+> session:  {
+
+> > firstName,
+
+> > lastName,
+
+> > id,
+
+> > username,
+
+> > email
+
+}   
+
+    
 > spots: [
         {
           "id": 1,
